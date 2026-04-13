@@ -1,0 +1,14 @@
+{
+    "name": "Plyr Player",
+    "version": "1.0.0",
+    "description": "Provides Plyr Player block.",
+    "author": "Jankx",
+    "extension_id": "plyr-player",
+    "caller": {
+        "file": "PlyrPlayerExtension.php",
+        "class": "Jankx\\Extensions\\PlyrPlayer\\PlyrPlayerExtension",
+        "method": "init"
+    },
+    "auto_activate": true,
+    "enabled": true
+}

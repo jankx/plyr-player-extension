@@ -1,0 +1,14 @@
+{
+    "name": "jankx/plyr-player",
+    "description": "Plyr Player",
+    "type": "jankx-extension",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Jankx\\Extensions\\PlyrPlayer\\": [
+                "",
+                "includes/"
+            ]
+        }
+    }
+}
