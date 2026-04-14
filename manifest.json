@@ -1,6 +1,6 @@
 {
     "name": "Plyr Player",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Provides Plyr Player block.",
     "author": "Jankx",
     "extension_id": "plyr-player",
